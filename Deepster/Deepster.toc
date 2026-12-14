@@ -1,0 +1,16 @@
+## Interface: 16001
+## Title: Deepster
+## Notes: A damage meter that lives in its own chat tab: damage, healing and more, from the game's own numbers.
+## Version: 0.1.0
+## Author: everyday3d
+## License: GPL-3.0-or-later
+## IconTexture: Interface\AddOns\Deepster\media\icon
+## SavedVariables: DeepsterDB
+## OptionalDeps: ForeverLazy
+
+Debug.lua
+Core.lua
+Look.lua
+UpdateCheck.lua
+Meter.lua
+Options.lua
