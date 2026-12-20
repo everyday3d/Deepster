@@ -1,0 +1,20 @@
+-- What's new, shown in the What's new window. Made from CHANGELOG.md by tools\make_whatsnew.ps1: do not edit by hand.
+local ADDON, ns = ...
+ns.NewsData = {
+    { version = "0.1.3", changes = {
+        "Fully restart the game after updating (this version adds a new file).",
+        "One What's new window for all of my addons. After an update it opens by itself and lists every addon you have installed, each with its logo. Open it any time with /deeps new.",
+        "A shout out to the guild Leave it to Cleaver.",
+    } },
+    { version = "0.1.2", changes = {
+        "Fully restart the game after updating.",
+        "After an update, what changed is shown in chat, once.",
+    } },
+    { version = "0.1.1", changes = {
+        "Fixed: in a narrow chat tab the player rows wrapped and pushed the buttons off the top. Each player is now one line.",
+        "Every bar is the same width; the percentage is left off when there is no room for it.",
+    } },
+    { version = "0.1.0", changes = {
+        "First release: the damage meter from Forever Lazy, on its own.",
+    } },
+}

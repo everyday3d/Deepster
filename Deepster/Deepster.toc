@@ -1,14 +1,15 @@
 ## Interface: 16001
 ## Title: Deepster
 ## Notes: A damage meter that lives in its own chat tab: damage, healing and more, from the game's own numbers.
-## Version: 0.1.2
-## X-Whats-New: 0.1.2 | After an update, what changed now shows here in chat.
+## Version: 0.1.3
+## X-Whats-New: 0.1.3 | One What's new window for all of my addons: type /deeps new. Restart the game.
 ## Author: everyday3d
 ## License: GPL-3.0-or-later
 ## IconTexture: Interface\AddOns\Deepster\media\icon
 ## SavedVariables: DeepsterDB, DeepsterSeen
 ## OptionalDeps: ForeverLazy
 
+WhatsNew.lua
 Debug.lua
 Core.lua
 Look.lua
