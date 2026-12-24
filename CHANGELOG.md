@@ -1,5 +1,10 @@
 # Changelog
 
+## 0.1.4
+
+### Fixed
+- The damage meter's per-second views show damage per second again, not the total.
+
 ## 0.1.3
 
 Fully restart the game after updating (this version adds a new file).

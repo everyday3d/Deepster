@@ -61,7 +61,7 @@ local function Build()
     note = panel:CreateFontString(nil, "ARTWORK", "GameFontHighlightSmall")
     note:SetPoint("TOPLEFT", 16, -40)
     Check("Damage meter on", 16, -60, function(db) return db.meterOn == true end, function(_, v) addon.MeterSet(v) end)
-    Check("Live bars while I fight", 16, -85, function(db) return db.meterLive == true end,
+    Check("Live bars while I fight", 16, -85, function(db) return db.meterLive ~= false end,
         function(_, v) addon.Command(v and "live on" or "live off") end)
     Check("Start fresh in a new dungeon or raid", 16, -110, function(db) return db.meterAutoReset ~= false end,
         function(_, v) addon.Command(v and "autoreset on" or "autoreset off") end)
