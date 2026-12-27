@@ -1,6 +1,10 @@
 -- What's new, shown in the What's new window. Made from CHANGELOG.md by tools\make_whatsnew.ps1: do not edit by hand.
 local ADDON, ns = ...
 ns.NewsData = {
+    { version = "0.2.0", changes = {
+        "The options page has a new look: a title band, a switch for each setting and teal buttons.",
+        "Fully quit and restart the game after updating (there is a new file).",
+    } },
     { version = "0.1.4", changes = {
         "The damage meter's per-second views show damage per second again, not the total.",
     } },

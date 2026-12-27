@@ -1,8 +1,8 @@
 ## Interface: 16001
 ## Title: Deepster
 ## Notes: A damage meter that lives in its own chat tab: damage, healing and more, from the game's own numbers.
-## Version: 0.1.4
-## X-Whats-New: 0.1.4 | The per-second views are fixed.
+## Version: 0.2.0
+## X-Whats-New: 0.2.0 | A new look for the options page. Restart the game.
 ## Author: everyday3d
 ## License: GPL-3.0-or-later
 ## IconTexture: Interface\AddOns\Deepster\media\icon
@@ -15,4 +15,5 @@ Core.lua
 Look.lua
 UpdateCheck.lua
 Meter.lua
+OptionsKit.lua
 Options.lua
