@@ -1,6 +1,10 @@
 -- What's new, shown in the What's new window. Made from CHANGELOG.md by tools\make_whatsnew.ps1: do not edit by hand.
 local ADDON, ns = ...
 ns.NewsData = {
+    { version = "0.2.3", changes = {
+        "Fully quit and restart the game after updating (there are new pictures).",
+        "The rounded corners of Deepster's windows have their pictures again.",
+    } },
     { version = "0.2.2", changes = {
         "The bars shown during a fight now scroll with the mouse wheel, with your own bar kept in sight, so a whole raid can be read.",
     } },
@@ -26,8 +30,5 @@ ns.NewsData = {
     { version = "0.1.1", changes = {
         "Fixed: in a narrow chat tab the player rows wrapped and pushed the buttons off the top. Each player is now one line.",
         "Every bar is the same width; the percentage is left off when there is no room for it.",
-    } },
-    { version = "0.1.0", changes = {
-        "First release: the damage meter from Forever Lazy, on its own.",
     } },
 }

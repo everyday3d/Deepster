@@ -1,5 +1,12 @@
 # Changelog
 
+## 0.2.3
+
+Fully quit and restart the game after updating (there are new pictures).
+
+### Fixed
+- The rounded corners of Deepster's windows have their pictures again.
+
 ## 0.2.2
 
 ### Fixed
