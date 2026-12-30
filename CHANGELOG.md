@@ -1,5 +1,10 @@
 # Changelog
 
+## 0.2.2
+
+### Fixed
+- The bars shown during a fight now scroll with the mouse wheel, with your own bar kept in sight, so a whole raid can be read.
+
 ## 0.2.1
 
 ### Changed

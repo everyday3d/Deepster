@@ -1,6 +1,9 @@
 -- What's new, shown in the What's new window. Made from CHANGELOG.md by tools\make_whatsnew.ps1: do not edit by hand.
 local ADDON, ns = ...
 ns.NewsData = {
+    { version = "0.2.2", changes = {
+        "The bars shown during a fight now scroll with the mouse wheel, with your own bar kept in sight, so a whole raid can be read.",
+    } },
     { version = "0.2.1", changes = {
         "Rounder corners on windows, buttons and panels, and switches where there were still tick boxes.",
     } },

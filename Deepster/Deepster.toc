@@ -1,8 +1,8 @@
 ## Interface: 16001
 ## Title: Deepster
 ## Notes: A damage meter that lives in its own chat tab: damage, healing and more, from the game's own numbers.
-## Version: 0.2.1
-## X-Whats-New: 0.2.1 | Rounder corners and switches.
+## Version: 0.2.2
+## X-Whats-New: 0.2.2 | The bars in a fight scroll now.
 ## Author: everyday3d
 ## License: GPL-3.0-or-later
 ## IconTexture: Interface\AddOns\Deepster\media\icon
